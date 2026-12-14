@@ -1,0 +1,721 @@
+﻿annee,profession_sante,region,libelle_region,departement,libelle_departement,effectif_medecin_install_zsd,taux_evolution_annuel,taux_evolution_annuel_integer
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),3,Guyane,999,Tout département,6,0.500,50.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),4,La Réunion,974,La Réunion,2,NC,
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,28,Eure-et-Loir,8,0.600,60.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,37,Indre-et-Loire,7,0.400,40.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,45,Loiret,11,-0.267,-26.700000000000003
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,21,Côte-d'Or,8,0.600,60.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,70,Haute-Saône,6,1.000,100.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,71,Saône-et-Loire,12,-0.200,-20.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,61,Orne,16,1.000,100.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,60,Oise,3,0.500,50.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,999,Tout département,18,0.385,38.5
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,52,Haute-Marne,4,1.000,100.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,999,Tout département,25,0.000,0.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,29,Finistère,3,-0.250,-25.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,35,Ille-et-Vilaine,2,-0.600,-60.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,56,Morbihan,4,0.333,33.300000000000004
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,999,Tout département,14,-0.067,-6.7
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,23,Creuse,8,1.667,166.70000000000002
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,47,Lot-et-Garonne,8,1.000,100.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,64,Pyrénées-Atlantiques,2,1.000,100.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,11,Aude,9,-0.100,-10.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,32,Gers,3,0.000,0.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,34,Hérault,6,-0.333,-33.300000000000004
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,46,Lot,4,-0.200,-20.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,3,Allier,3,0.500,50.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,15,Cantal,3,-0.400,-40.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,38,Isère,12,2.000,200.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,13,Bouches-du-Rhône,18,2.000,200.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,83,Var,4,0.333,33.300000000000004
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,999,Tout département,40,0.176,17.599999999999998
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),99,FRANCE,999,FRANCE,673,0.077,7.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),1,Guadeloupe,999,Tout département,12,3.000,300.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,77,Seine-et-Marne,25,0.250,25.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,78,Yvelines,7,-0.533,-53.300000000000004
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,95,Val-d'Oise,28,-0.282,-28.199999999999996
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,999,Tout département,171,-0.197,-19.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,36,Indre,7,0.167,16.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,45,Loiret,9,-0.182,-18.2
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,999,Tout département,37,-0.140,-14.000000000000002
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,21,Côte-d'Or,4,-0.500,-50.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,71,Saône-et-Loire,15,0.250,25.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,89,Yonne,5,-0.444,-44.4
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,14,Calvados,1,-0.500,-50.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,51,Marne,0,NC,
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,55,Meuse,3,0.500,50.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,57,Moselle,2,1.000,100.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,68,Haut-Rhin,5,-0.167,-16.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,53,Mayenne,4,0.000,0.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,85,Vendée,4,0.000,0.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,35,Ille-et-Vilaine,2,0.000,0.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,33,Gironde,1,-0.857,-85.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,40,Landes,7,1.333,133.29999999999998
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,47,Lot-et-Garonne,2,-0.750,-75.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,79,Deux-Sèvres,5,-0.167,-16.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,86,Vienne,2,0.000,0.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,87,Haute-Vienne,2,NC,
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,46,Lot,3,-0.250,-25.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,48,Lozère,2,-0.600,-60.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,999,Tout département,65,-0.058,-5.800000000000001
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,7,Ardèche,5,-0.444,-44.4
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,15,Cantal,5,0.667,66.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,26,Drôme,9,3.500,350.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,38,Isère,10,-0.167,-16.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,43,Haute-Loire,2,-0.846,-84.6
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,63,Puy-de-Dôme,4,-0.429,-42.9
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,69,Rhône,5,0.667,66.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,13,Bouches-du-Rhône,7,-0.611,-61.1
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,83,Var,3,-0.250,-25.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,84,Vaucluse,4,-0.333,-33.300000000000004
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,999,Tout département,31,-0.225,-22.5
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,2B,Haute-Corse,2,-0.667,-66.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,999,Tout département,2,-0.714,-71.39999999999999
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),2,Martinique,999,Tout département,6,-0.538,-53.800000000000004
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),6,Mayotte,976,Mayotte,3,NC,
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),6,Mayotte,999,Tout département,3,NC,
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,91,Essonne,12,-0.538,-53.800000000000004
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,93,Seine-Saint-Denis,47,0.343,34.300000000000004
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,71,Saône-et-Loire,13,-0.133,-13.3
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,27,Eure,9,-0.100,-10.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,2,Aisne,4,-0.333,-33.300000000000004
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,51,Marne,2,NC,
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,88,Vosges,0,-1.000,-100.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,44,Loire-Atlantique,6,-0.333,-33.300000000000004
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,85,Vendée,9,1.250,125.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,35,Ille-et-Vilaine,4,1.000,100.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,56,Morbihan,7,6.000,600.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,16,Charente,4,-0.200,-20.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,64,Pyrénées-Atlantiques,1,0.000,0.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,86,Vienne,1,-0.500,-50.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,9,Ariège,2,1.000,100.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,30,Gard,8,-0.200,-20.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,31,Haute-Garonne,3,0.500,50.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,32,Gers,11,0.833,83.3
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,34,Hérault,6,-0.143,-14.299999999999999
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,48,Lozère,1,-0.500,-50.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,81,Tarn,6,-0.400,-40.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,82,Tarn-et-Garonne,1,-0.667,-66.7
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,7,Ardèche,10,1.000,100.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,38,Isère,17,0.700,70.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,43,Haute-Loire,6,2.000,200.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,63,Puy-de-Dôme,7,0.750,75.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,69,Rhône,11,1.200,120.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,13,Bouches-du-Rhône,11,0.571,57.099999999999994
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,999,Tout département,43,0.387,38.7
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,2B,Haute-Corse,2,0.000,0.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,999,Tout département,4,1.000,100.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),99,FRANCE,999,FRANCE,660,0.082,8.200000000000001
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),2,Martinique,972,Martinique,11,0.833,83.3
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),3,Guyane,973,Guyane,3,0.000,0.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),3,Guyane,999,Tout département,3,0.000,0.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),4,La Réunion,999,Tout département,0,NC,
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),6,Mayotte,976,Mayotte,2,-0.333,-33.300000000000004
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,78,Yvelines,11,-0.313,-31.3
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,91,Essonne,19,0.583,58.3
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,94,Val-de-Marne,24,0.500,50.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,999,Tout département,153,-0.131,-13.100000000000001
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,37,Indre-et-Loire,3,-0.700,-70.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,45,Loiret,9,-0.308,-30.8
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,39,Jura,6,0.000,0.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,71,Saône-et-Loire,11,-0.154,-15.4
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,89,Yonne,11,1.750,175.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,999,Tout département,44,0.073,7.3
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,27,Eure,5,-0.444,-44.4
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,2,Aisne,5,0.250,25.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,59,Nord,11,1.750,175.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,62,Pas-de-Calais,2,-0.750,-75.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,80,Somme,0,-1.000,-100.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,8,Ardennes,2,0.000,0.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,10,Aube,4,NC,
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,51,Marne,1,-0.500,-50.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,55,Meuse,4,0.333,33.300000000000004
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,68,Haut-Rhin,9,-0.308,-30.8
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,49,Maine-et-Loire,4,-0.200,-20.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,53,Mayenne,11,1.200,120.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,85,Vendée,3,-0.667,-66.7
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,999,Tout département,40,-0.111,-11.1
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,56,Morbihan,10,0.429,42.9
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,16,Charente,9,1.250,125.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,19,Corrèze,1,NC,
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,24,Dordogne,4,0.000,0.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,33,Gironde,3,0.500,50.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,47,Lot-et-Garonne,4,-0.200,-20.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,64,Pyrénées-Atlantiques,3,2.000,200.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,86,Vienne,1,0.000,0.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,87,Haute-Vienne,2,0.000,0.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,9,Ariège,1,-0.500,-50.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,32,Gers,2,-0.818,-81.8
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,66,Pyrénées-Orientales,3,-0.400,-40.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,7,Ardèche,4,-0.600,-60.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,63,Puy-de-Dôme,4,-0.429,-42.9
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,69,Rhône,2,-0.818,-81.8
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,5,Hautes-Alpes,5,-0.375,-37.5
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,999,Tout département,8,1.000,100.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),6,Mayotte,976,Mayotte,5,1.500,150.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,75,Paris,24,0.333,33.300000000000004
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,78,Yvelines,7,-0.364,-36.4
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,91,Essonne,18,-0.053,-5.3
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,93,Seine-Saint-Denis,31,0.033,3.3000000000000003
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,94,Val-de-Marne,15,-0.375,-37.5
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,95,Val-d'Oise,34,0.545,54.50000000000001
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,999,Tout département,154,0.007,0.7000000000000001
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,28,Eure-et-Loir,7,-0.222,-22.2
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,41,Loir-et-Cher,10,-0.091,-9.1
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,45,Loiret,17,0.889,88.9
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,25,Doubs,5,1.500,150.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,58,Nièvre,2,-0.750,-75.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,71,Saône-et-Loire,12,0.091,9.1
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,90,Territoire de Belfort,1,NC,
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,27,Eure,3,-0.400,-40.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,61,Orne,9,0.500,50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,2,Aisne,8,0.600,60.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,62,Pas-de-Calais,2,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,80,Somme,0,NC,
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,52,Haute-Marne,1,-0.500,-50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,55,Meuse,1,-0.750,-75.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,67,Bas-Rhin,2,1.000,100.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,88,Vosges,2,-0.333,-33.300000000000004
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,44,Loire-Atlantique,7,0.167,16.7
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,29,Finistère,1,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,999,Tout département,18,0.059,5.8999999999999995
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,86,Vienne,1,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,32,Gers,8,3.000,300.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,34,Hérault,9,0.500,50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,46,Lot,1,NC,
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,81,Tarn,6,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,1,Ain,4,-0.500,-50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,7,Ardèche,6,0.500,50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,15,Cantal,2,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,42,Loire,10,1.000,100.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,73,Savoie,2,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,4,Alpes-de-Haute-Provence,10,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,5,Hautes-Alpes,1,-0.800,-80.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,84,Vaucluse,2,1.000,100.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),1,Guadeloupe,999,Tout département,13,0.083,8.3
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),3,Guyane,973,Guyane,9,2.000,200.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),4,La Réunion,999,Tout département,0,-1.000,-100.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,75,Paris,35,0.458,45.800000000000004
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,77,Seine-et-Marne,26,0.444,44.4
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,78,Yvelines,18,1.571,157.1
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,95,Val-d'Oise,38,0.118,11.799999999999999
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,70,Haute-Saône,4,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,71,Saône-et-Loire,19,0.583,58.3
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,90,Territoire de Belfort,1,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,27,Eure,12,3.000,300.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,50,Manche,4,1.000,100.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,61,Orne,8,-0.111,-11.1
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,2,Aisne,11,0.375,37.5
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,80,Somme,2,NC,
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,52,Haute-Marne,2,1.000,100.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,55,Meuse,1,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,88,Vosges,0,-1.000,-100.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,999,Tout département,41,0.519,51.9
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,53,Mayenne,5,0.250,25.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,85,Vendée,2,-0.500,-50.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,56,Morbihan,4,-0.600,-60.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,999,Tout département,14,-0.222,-22.2
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,17,Charente-Maritime,2,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,19,Corrèze,1,-0.750,-75.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,24,Dordogne,8,3.000,300.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,40,Landes,3,-0.250,-25.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,47,Lot-et-Garonne,4,1.000,100.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,64,Pyrénées-Atlantiques,4,NC,
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,87,Haute-Vienne,2,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,999,Tout département,51,0.244,24.4
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,30,Gard,12,0.714,71.39999999999999
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,31,Haute-Garonne,7,1.333,133.29999999999998
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,46,Lot,7,6.000,600.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,65,Hautes-Pyrénées,5,0.667,66.7
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,82,Tarn-et-Garonne,5,0.667,66.7
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,999,Tout département,104,0.625,62.5
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,1,Ain,4,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,7,Ardèche,9,0.500,50.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,43,Haute-Loire,7,-0.125,-12.5
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,63,Puy-de-Dôme,12,5.000,500.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,74,Haute-Savoie,4,-0.200,-20.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,4,Alpes-de-Haute-Provence,9,-0.100,-10.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,13,Bouches-du-Rhône,17,0.063,6.3
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,999,Tout département,62,0.319,31.900000000000002
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,2A,Corse-du-Sud,3,2.000,200.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,2B,Haute-Corse,2,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),99,FRANCE,999,FRANCE,891,0.451,45.1
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),2,Martinique,972,Martinique,9,0.125,12.5
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),2,Martinique,999,Tout département,9,0.125,12.5
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),4,La Réunion,999,Tout département,2,NC,
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,77,Seine-et-Marne,20,-0.355,-35.5
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,91,Essonne,24,-0.172,-17.2
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,92,Hauts-de-Seine,16,2.200,220.00000000000003
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,94,Val-de-Marne,27,0.588,58.8
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,95,Val-d'Oise,39,0.393,39.300000000000004
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,36,Indre,6,0.500,50.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,25,Doubs,2,-0.667,-66.7
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,999,Tout département,46,-0.148,-14.799999999999999
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,14,Calvados,2,-0.600,-60.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,27,Eure,2,-0.778,-77.8
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,50,Manche,6,0.500,50.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,2,Aisne,0,-1.000,-100.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,80,Somme,0,NC,
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,8,Ardennes,2,1.000,100.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,10,Aube,3,-0.250,-25.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,54,Meurthe-et-Moselle,4,0.000,0.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,55,Meuse,2,NC,
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,57,Moselle,1,-0.750,-75.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,67,Bas-Rhin,1,0.000,0.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,68,Haut-Rhin,6,0.200,20.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,88,Vosges,2,1.000,100.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,44,Loire-Atlantique,5,-0.375,-37.5
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,49,Maine-et-Loire,7,1.333,133.29999999999998
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,22,Côtes-d'Armor,5,0.667,66.7
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,16,Charente,7,1.333,133.29999999999998
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,17,Charente-Maritime,2,-0.333,-33.300000000000004
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,19,Corrèze,1,NC,
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,33,Gironde,7,2.500,250.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,40,Landes,3,2.000,200.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,86,Vienne,2,1.000,100.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,87,Haute-Vienne,0,NC,
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,9,Ariège,3,0.500,50.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,30,Gard,7,0.000,0.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,48,Lozère,5,1.500,150.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,65,Hautes-Pyrénées,1,-0.500,-50.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,82,Tarn-et-Garonne,6,0.500,50.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,7,Ardèche,9,1.250,125.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,26,Drôme,2,-0.667,-66.7
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,42,Loire,5,0.250,25.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,43,Haute-Loire,13,2.250,225.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,63,Puy-de-Dôme,7,1.333,133.29999999999998
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,69,Rhône,3,0.000,0.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,999,Tout département,69,0.232,23.200000000000003
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,4,Alpes-de-Haute-Provence,3,-0.500,-50.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,6,Alpes-Maritimes,7,-0.222,-22.2
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,999,Tout département,7,0.750,75.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),1,Guadeloupe,971,Guadeloupe,12,3.000,300.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),3,Guyane,973,Guyane,6,0.000,0.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),4,La Réunion,999,Tout département,0,-1.000,-100.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),6,Mayotte,999,Tout département,0,-1.000,-100.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,75,Paris,18,-0.400,-40.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,92,Hauts-de-Seine,6,-0.625,-62.5
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,93,Seine-Saint-Denis,35,-0.167,-16.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,18,Cher,3,-0.250,-25.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,37,Indre-et-Loire,3,-0.571,-57.099999999999994
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,25,Doubs,4,1.000,100.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,90,Territoire de Belfort,2,1.000,100.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,27,Eure,10,4.000,400.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,50,Manche,0,-1.000,-100.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,61,Orne,9,-0.438,-43.8
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,76,Seine-Maritime,1,0.000,0.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,2,Aisne,6,NC,
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,59,Nord,4,-0.429,-42.9
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,62,Pas-de-Calais,8,0.000,0.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,999,Tout département,20,0.111,11.1
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,8,Ardennes,0,-1.000,-100.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,10,Aube,3,0.000,0.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,52,Haute-Marne,5,0.250,25.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,67,Bas-Rhin,3,2.000,200.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,88,Vosges,3,0.500,50.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,999,Tout département,27,0.080,8.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,72,Sarthe,17,0.308,30.8
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,999,Tout département,36,0.091,9.1
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,29,Finistère,1,-0.667,-66.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,19,Corrèze,0,-1.000,-100.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,24,Dordogne,5,1.500,150.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,64,Pyrénées-Atlantiques,1,-0.500,-50.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,9,Ariège,1,-0.667,-66.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,11,Aude,10,0.111,11.1
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,30,Gard,10,0.429,42.9
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,32,Gers,6,1.000,100.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,66,Pyrénées-Orientales,6,0.000,0.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,1,Ain,11,0.833,83.3
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,42,Loire,7,0.400,40.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,74,Haute-Savoie,6,2.000,200.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,999,Tout département,72,0.043,4.3
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,4,Alpes-de-Haute-Provence,1,-0.667,-66.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,5,Hautes-Alpes,5,1.500,150.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,6,Alpes-Maritimes,11,0.571,57.099999999999994
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,2A,Corse-du-Sud,0,-1.000,-100.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),99,FRANCE,999,FRANCE,610,-0.094,-9.4
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),1,Guadeloupe,999,Tout département,12,0.000,0.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),2,Martinique,972,Martinique,6,-0.538,-53.800000000000004
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),3,Guyane,973,Guyane,3,-0.500,-50.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),3,Guyane,999,Tout département,3,-0.500,-50.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),4,La Réunion,974,La Réunion,0,NC,
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),4,La Réunion,999,Tout département,0,NC,
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,75,Paris,26,0.444,44.4
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,78,Yvelines,16,1.286,128.6
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,94,Val-de-Marne,16,-0.385,-38.5
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,95,Val-d'Oise,26,-0.071,-7.1
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,36,Indre,2,-0.714,-71.39999999999999
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,37,Indre-et-Loire,10,2.333,233.3
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,39,Jura,6,0.500,50.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,58,Nièvre,8,-0.273,-27.3
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,999,Tout département,41,-0.128,-12.8
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,14,Calvados,4,3.000,300.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,50,Manche,5,NC,
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,76,Seine-Maritime,5,4.000,400.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,59,Nord,4,0.000,0.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,60,Oise,2,1.000,100.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,999,Tout département,19,-0.050,-5.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,52,Haute-Marne,3,-0.400,-40.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,54,Meurthe-et-Moselle,2,-0.333,-33.300000000000004
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,55,Meuse,3,0.000,0.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,57,Moselle,3,0.500,50.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,68,Haut-Rhin,13,1.600,160.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,53,Mayenne,5,0.250,25.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,999,Tout département,45,0.250,25.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,29,Finistère,0,-1.000,-100.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,17,Charente-Maritime,4,-0.333,-33.300000000000004
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,23,Creuse,2,-0.600,-60.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,33,Gironde,2,1.000,100.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,79,Deux-Sèvres,4,-0.200,-20.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,12,Aveyron,6,1.000,100.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,65,Hautes-Pyrénées,3,0.500,50.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,66,Pyrénées-Orientales,5,-0.167,-16.7
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,1,Ain,7,-0.364,-36.4
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,26,Drôme,6,-0.333,-33.300000000000004
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,42,Loire,6,-0.143,-14.299999999999999
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,73,Savoie,5,-0.167,-16.7
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,74,Haute-Savoie,5,-0.167,-16.7
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,4,Alpes-de-Haute-Provence,4,3.000,300.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,5,Hautes-Alpes,8,0.600,60.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,6,Alpes-Maritimes,12,0.091,9.1
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,83,Var,6,1.000,100.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,84,Vaucluse,2,-0.500,-50.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),1,Guadeloupe,999,Tout département,10,-0.167,-16.7
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),2,Martinique,999,Tout département,11,0.833,83.3
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),4,La Réunion,974,La Réunion,0,NC,
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,93,Seine-Saint-Denis,30,-0.362,-36.199999999999996
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,95,Val-d'Oise,22,-0.154,-15.4
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,36,Indre,5,1.500,150.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,41,Loir-et-Cher,11,0.571,57.099999999999994
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,999,Tout département,40,-0.149,-14.899999999999999
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,21,Côte-d'Or,2,1.000,100.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,25,Doubs,2,-0.333,-33.300000000000004
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,58,Nièvre,8,0.000,0.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,70,Haute-Saône,4,0.000,0.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,90,Territoire de Belfort,0,-1.000,-100.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,14,Calvados,4,0.000,0.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,76,Seine-Maritime,2,-0.600,-60.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,999,Tout département,22,0.158,15.8
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,52,Haute-Marne,2,-0.333,-33.300000000000004
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,54,Meurthe-et-Moselle,4,1.000,100.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,57,Moselle,2,-0.333,-33.300000000000004
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,67,Bas-Rhin,1,NC,
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,44,Loire-Atlantique,6,0.000,0.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,72,Sarthe,16,-0.200,-20.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,22,Côtes-d'Armor,4,1.000,100.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,29,Finistère,1,NC,
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,999,Tout département,38,0.188,18.8
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,11,Aude,8,-0.529,-52.900000000000006
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,12,Aveyron,2,-0.667,-66.7
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,30,Gard,5,-0.375,-37.5
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,46,Lot,0,-1.000,-100.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,48,Lozère,2,1.000,100.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,65,Hautes-Pyrénées,0,-1.000,-100.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,82,Tarn-et-Garonne,5,4.000,400.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,999,Tout département,50,-0.296,-29.599999999999998
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,1,Ain,8,0.143,14.299999999999999
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,3,Allier,1,-0.750,-75.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,26,Drôme,4,-0.333,-33.300000000000004
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,43,Haute-Loire,8,0.333,33.300000000000004
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,74,Haute-Savoie,3,-0.400,-40.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,4,Alpes-de-Haute-Provence,10,1.500,150.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,6,Alpes-Maritimes,8,-0.333,-33.300000000000004
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,13,Bouches-du-Rhône,19,0.727,72.7
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,83,Var,5,-0.167,-16.7
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,84,Vaucluse,1,-0.500,-50.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,2A,Corse-du-Sud,3,0.500,50.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,2B,Haute-Corse,5,1.500,150.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),1,Guadeloupe,971,Guadeloupe,12,0.200,20.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),1,Guadeloupe,999,Tout département,12,0.200,20.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),2,Martinique,999,Tout département,11,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),3,Guyane,973,Guyane,3,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),6,Mayotte,999,Tout département,5,1.500,150.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,77,Seine-et-Marne,18,-0.250,-25.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,999,Tout département,46,0.150,15.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,21,Côte-d'Or,1,-0.500,-50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,89,Yonne,6,-0.455,-45.5
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,14,Calvados,1,-0.750,-75.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,999,Tout département,20,-0.091,-9.1
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,59,Nord,10,-0.091,-9.1
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,999,Tout département,25,0.136,13.600000000000001
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,8,Ardennes,1,-0.500,-50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,10,Aube,6,0.500,50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,54,Meurthe-et-Moselle,3,-0.250,-25.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,68,Haut-Rhin,6,-0.333,-33.300000000000004
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,49,Maine-et-Loire,6,0.500,50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,85,Vendée,4,0.333,33.300000000000004
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,999,Tout département,35,-0.125,-12.5
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,16,Charente,11,0.222,22.2
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,17,Charente-Maritime,2,-0.600,-60.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,40,Landes,4,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,64,Pyrénées-Atlantiques,0,-1.000,-100.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,87,Haute-Vienne,2,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,12,Aveyron,1,-0.500,-50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,30,Gard,7,0.400,40.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,48,Lozère,1,-0.500,-50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,66,Pyrénées-Orientales,8,1.667,166.70000000000002
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,26,Drôme,0,-1.000,-100.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,38,Isère,16,-0.158,-15.8
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,43,Haute-Loire,8,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,63,Puy-de-Dôme,2,-0.500,-50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,69,Rhône,9,3.500,350.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,6,Alpes-Maritimes,13,0.625,62.5
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,83,Var,5,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),99,FRANCE,999,FRANCE,614,0.020,2.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),2,Martinique,972,Martinique,15,0.364,36.4
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),3,Guyane,999,Tout département,9,2.000,200.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),4,La Réunion,974,La Réunion,0,-1.000,-100.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,92,Hauts-de-Seine,16,1.286,128.6
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,93,Seine-Saint-Denis,76,1.452,145.2
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,94,Val-de-Marne,27,0.800,80.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,999,Tout département,268,0.740,74.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,28,Eure-et-Loir,6,-0.143,-14.299999999999999
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,36,Indre,4,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,999,Tout département,38,-0.174,-17.4
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,21,Côte-d'Or,4,3.000,300.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,39,Jura,5,0.667,66.7
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,14,Calvados,1,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,60,Oise,4,-0.200,-20.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,62,Pas-de-Calais,14,6.000,600.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,999,Tout département,40,0.600,60.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,51,Marne,4,3.000,300.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,67,Bas-Rhin,5,1.500,150.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,999,Tout département,47,0.343,34.300000000000004
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,22,Côtes-d'Armor,6,0.200,20.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,16,Charente,8,-0.273,-27.3
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,23,Creuse,9,2.000,200.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,79,Deux-Sèvres,6,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,86,Vienne,2,1.000,100.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,9,Ariège,6,1.000,100.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,11,Aude,13,0.182,18.2
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,12,Aveyron,5,4.000,400.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,34,Hérault,9,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,48,Lozère,4,3.000,300.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,38,Isère,15,-0.063,-6.3
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,999,Tout département,75,0.136,13.600000000000001
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,83,Var,4,-0.200,-20.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,84,Vaucluse,7,2.500,250.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,999,Tout département,5,0.667,66.7
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),1,Guadeloupe,971,Guadeloupe,3,-0.400,-40.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),1,Guadeloupe,999,Tout département,3,-0.400,-40.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),3,Guyane,973,Guyane,6,0.500,50.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),6,Mayotte,976,Mayotte,1,-0.800,-80.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),6,Mayotte,999,Tout département,1,-0.800,-80.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,75,Paris,30,0.200,20.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,78,Yvelines,15,0.000,0.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,93,Seine-Saint-Denis,42,0.000,0.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,999,Tout département,213,0.109,10.9
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,18,Cher,4,0.000,0.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,41,Loir-et-Cher,7,-0.125,-12.5
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,999,Tout département,43,0.049,4.9
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,39,Jura,1,-0.667,-66.7
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,58,Nièvre,7,2.500,250.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,89,Yonne,9,-0.400,-40.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,90,Territoire de Belfort,1,-0.800,-80.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,76,Seine-Maritime,1,-0.833,-83.3
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,999,Tout département,27,-0.156,-15.6
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,59,Nord,7,0.750,75.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,62,Pas-de-Calais,8,3.000,300.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,51,Marne,0,-1.000,-100.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,53,Mayenne,4,NC,
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,72,Sarthe,13,-0.235,-23.5
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,85,Vendée,4,NC,
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,999,Tout département,33,0.179,17.9
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,24,Dordogne,2,1.000,100.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,79,Deux-Sèvres,6,2.000,200.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,999,Tout département,48,1.286,128.6
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,12,Aveyron,1,-0.833,-83.3
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,31,Haute-Garonne,8,0.143,14.299999999999999
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,66,Pyrénées-Orientales,6,-0.571,-57.099999999999994
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,81,Tarn,10,-0.412,-41.199999999999996
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,999,Tout département,69,-0.216,-21.6
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,1,Ain,6,-0.455,-45.5
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,73,Savoie,4,0.333,33.300000000000004
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,74,Haute-Savoie,2,-0.714,-71.39999999999999
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,5,Hautes-Alpes,2,-0.500,-50.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,84,Vaucluse,6,0.000,0.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,2A,Corse-du-Sud,1,0.000,0.0
+2020,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,2B,Haute-Corse,6,1.000,100.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),2,Martinique,972,Martinique,13,0.444,44.4
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),2,Martinique,999,Tout département,13,0.444,44.4
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),3,Guyane,999,Tout département,6,0.000,0.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),4,La Réunion,974,La Réunion,0,-1.000,-100.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),6,Mayotte,976,Mayotte,0,-1.000,-100.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,91,Essonne,26,0.083,8.3
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,94,Val-de-Marne,26,-0.037,-3.6999999999999997
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,28,Eure-et-Loir,6,-0.250,-25.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,41,Loir-et-Cher,9,0.286,28.599999999999998
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,39,Jura,4,3.000,300.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,58,Nièvre,11,0.571,57.099999999999994
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,70,Haute-Saône,2,-0.667,-66.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,999,Tout département,47,0.022,2.1999999999999997
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,999,Tout département,21,-0.222,-22.2
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,60,Oise,1,-0.667,-66.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,80,Somme,1,NC,
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,54,Meurthe-et-Moselle,3,-0.250,-25.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,44,Loire-Atlantique,9,0.800,80.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,49,Maine-et-Loire,2,-0.714,-71.39999999999999
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,22,Côtes-d'Armor,5,0.000,0.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,56,Morbihan,1,-0.750,-75.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,999,Tout département,9,-0.357,-35.699999999999996
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,16,Charente,5,-0.286,-28.599999999999998
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,17,Charente-Maritime,6,2.000,200.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,23,Creuse,5,-0.375,-37.5
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,999,Tout département,41,-0.146,-14.6
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,12,Aveyron,3,2.000,200.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,31,Haute-Garonne,2,-0.750,-75.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,34,Hérault,7,0.167,16.7
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,65,Hautes-Pyrénées,2,1.000,100.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,81,Tarn,10,0.000,0.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,82,Tarn-et-Garonne,3,-0.500,-50.0
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,3,Allier,2,-0.333,-33.300000000000004
+2021,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,73,Savoie,6,0.500,50.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),1,Guadeloupe,971,Guadeloupe,12,0.000,0.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,77,Seine-et-Marne,20,-0.200,-20.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,92,Hauts-de-Seine,13,1.167,116.7
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,999,Tout département,176,0.029,2.9000000000000004
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,18,Cher,4,0.333,33.300000000000004
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,28,Eure-et-Loir,11,0.833,83.3
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,41,Loir-et-Cher,7,-0.222,-22.2
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,45,Loiret,13,0.444,44.4
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,999,Tout département,47,0.270,27.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,21,Côte-d'Or,1,-0.750,-75.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,25,Doubs,3,-0.250,-25.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,70,Haute-Saône,4,1.000,100.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,89,Yonne,4,-0.200,-20.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,90,Territoire de Belfort,2,0.000,0.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,61,Orne,5,-0.444,-44.4
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,999,Tout département,28,0.333,33.300000000000004
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,62,Pas-de-Calais,8,0.000,0.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,80,Somme,1,0.000,0.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,8,Ardennes,2,NC,
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,10,Aube,0,-1.000,-100.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,67,Bas-Rhin,0,-1.000,-100.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,999,Tout département,28,0.037,3.6999999999999997
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,49,Maine-et-Loire,5,1.500,150.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,72,Sarthe,20,0.176,17.599999999999998
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,22,Côtes-d'Armor,2,-0.600,-60.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,999,Tout département,13,0.444,44.4
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,19,Corrèze,0,NC,
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,24,Dordogne,4,-0.200,-20.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,40,Landes,3,-0.571,-57.099999999999994
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,47,Lot-et-Garonne,5,1.500,150.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,87,Haute-Vienne,2,0.000,0.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,999,Tout département,32,-0.220,-22.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,11,Aude,17,0.700,70.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,46,Lot,2,-0.333,-33.300000000000004
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,999,Tout département,71,0.092,9.2
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,3,Allier,4,1.000,100.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,15,Cantal,5,0.000,0.0
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,999,Tout département,89,0.236,23.599999999999998
+2022,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,2A,Corse-du-Sud,2,NC,
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),1,Guadeloupe,971,Guadeloupe,10,-0.167,-16.7
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),6,Mayotte,999,Tout département,2,-0.333,-33.300000000000004
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,75,Paris,18,-0.308,-30.8
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,77,Seine-et-Marne,24,0.200,20.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,92,Hauts-de-Seine,5,-0.615,-61.5
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,18,Cher,3,-0.250,-25.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,28,Eure-et-Loir,9,-0.182,-18.2
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,50,Manche,5,0.000,0.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,61,Orne,6,0.200,20.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,999,Tout département,22,-0.214,-21.4
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,60,Oise,4,1.000,100.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,88,Vosges,3,NC,
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,999,Tout département,32,0.143,14.299999999999999
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,35,Ille-et-Vilaine,2,-0.500,-50.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,999,Tout département,17,0.308,30.8
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,17,Charente-Maritime,5,0.250,25.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,23,Creuse,1,-0.500,-50.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,40,Landes,4,0.333,33.300000000000004
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,79,Deux-Sèvres,1,-0.750,-75.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,31,Haute-Garonne,10,2.333,233.3
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,34,Hérault,6,0.000,0.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,81,Tarn,6,0.000,0.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,15,Cantal,2,-0.600,-60.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,38,Isère,19,0.118,11.799999999999999
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,42,Loire,5,-0.167,-16.7
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,73,Savoie,2,-0.600,-60.0
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,999,Tout département,62,-0.303,-30.3
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,999,Tout département,48,0.116,11.600000000000001
+2023,Médecins généralistes (hors médecins à expertise particulière - MEP),99,FRANCE,999,FRANCE,602,-0.088,-8.799999999999999
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),2,Martinique,972,Martinique,11,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),3,Guyane,999,Tout département,3,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),4,La Réunion,974,La Réunion,3,NC,
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),4,La Réunion,999,Tout département,3,NC,
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,92,Hauts-de-Seine,7,0.400,40.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,18,Cher,4,0.333,33.300000000000004
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,36,Indre,4,-0.200,-20.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,37,Indre-et-Loire,4,0.333,33.300000000000004
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,39,Jura,3,-0.500,-50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,70,Haute-Saône,4,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,999,Tout département,34,-0.227,-22.7
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,50,Manche,2,-0.600,-60.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,76,Seine-Maritime,5,1.500,150.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,60,Oise,5,0.250,25.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,51,Marne,1,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,57,Moselle,4,1.000,100.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,999,Tout département,27,-0.156,-15.6
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,53,Mayenne,4,-0.636,-63.6
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,72,Sarthe,14,-0.125,-12.5
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,22,Côtes-d'Armor,5,0.250,25.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,35,Ille-et-Vilaine,2,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,56,Morbihan,10,0.000,0.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,19,Corrèze,4,3.000,300.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,23,Creuse,3,2.000,200.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,24,Dordogne,2,-0.500,-50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,33,Gironde,4,0.333,33.300000000000004
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,47,Lot-et-Garonne,2,-0.500,-50.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,79,Deux-Sèvres,6,5.000,500.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,999,Tout département,41,0.079,7.9
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,9,Ariège,3,2.000,200.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,11,Aude,11,0.375,37.5
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,31,Haute-Garonne,3,-0.700,-70.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,65,Hautes-Pyrénées,3,NC,
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,82,Tarn-et-Garonne,3,-0.400,-40.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,999,Tout département,64,0.280,28.000000000000004
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,3,Allier,2,1.000,100.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,74,Haute-Savoie,5,0.667,66.7
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,999,Tout département,66,0.065,6.5
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,13,Bouches-du-Rhône,16,-0.158,-15.8
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,999,Tout département,47,-0.021,-2.1
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,2A,Corse-du-Sud,1,-0.667,-66.7
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,2B,Haute-Corse,2,-0.600,-60.0
+2024,Médecins généralistes (hors médecins à expertise particulière - MEP),94,Corse,999,Tout département,3,-0.625,-62.5
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),1,Guadeloupe,971,Guadeloupe,13,0.083,8.3
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),2,Martinique,999,Tout département,15,0.364,36.4
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),6,Mayotte,976,Mayotte,9,0.800,80.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),6,Mayotte,999,Tout département,9,0.800,80.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),11,Ile-de-France,91,Essonne,32,0.778,77.8
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,18,Cher,3,-0.250,-25.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,37,Indre-et-Loire,6,0.500,50.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,41,Loir-et-Cher,6,-0.400,-40.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),24,Centre-Val de Loire,45,Loiret,13,-0.235,-23.5
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,25,Doubs,8,0.600,60.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,58,Nièvre,14,6.000,600.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,89,Yonne,12,1.000,100.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),27,Bourgogne-Franche-Comté,999,Tout département,67,0.971,97.1
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,76,Seine-Maritime,8,0.600,60.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),28,Normandie,999,Tout département,33,0.650,65.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),32,Hauts-de-France,59,Nord,9,-0.100,-10.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,8,Ardennes,2,1.000,100.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,10,Aube,4,-0.333,-33.300000000000004
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,54,Meurthe-et-Moselle,6,1.000,100.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,57,Moselle,4,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),44,Grand Est,68,Haut-Rhin,13,1.167,116.7
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,44,Loire-Atlantique,13,0.857,85.7
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,49,Maine-et-Loire,6,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),52,Pays de la Loire,72,Sarthe,21,0.500,50.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,29,Finistère,2,1.000,100.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),53,Bretagne,35,Ille-et-Vilaine,2,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),75,Nouvelle-Aquitaine,33,Gironde,2,-0.500,-50.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,32,Gers,12,0.500,50.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,66,Pyrénées-Orientales,5,-0.375,-37.5
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),76,Occitanie,81,Tarn,14,1.333,133.29999999999998
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,3,Allier,5,1.500,150.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,15,Cantal,2,0.000,0.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,26,Drôme,3,NC,
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,42,Loire,4,-0.600,-60.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,69,Rhône,6,-0.333,-33.300000000000004
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),84,Auvergne-Rhône-Alpes,73,Savoie,4,1.000,100.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,5,Hautes-Alpes,10,9.000,900.0
+2025,Médecins généralistes (hors médecins à expertise particulière - MEP),93,Provence-Alpes-Côte d'Azur,6,Alpes-Maritimes,15,0.154,15.4

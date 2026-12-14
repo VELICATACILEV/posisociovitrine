@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Consultez les infographies PosiSocio sur les comportements électoraux et les inégalités géographiques, avec des visualisations interactives ouvrables dans l’application.">
+  <meta name="theme-color" content="#ffffff">
+  <!-- Cloudflare Web Analytics -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "85a44c5f8b0e4ec8980efdcf93269ca8"}'></script>
+  <link rel="icon" type="image/png" href="../../web/favicon.png?v=3">
+  <title>Infographies — PosiSocio</title>
+  <link rel="stylesheet" href="../style.css?v=5">
+  <script src="../navigation.js" defer></script>
+  <script src="../infographies.js" defer></script>
+</head>
+<body data-asset-prefix="../../">
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="../"><span>PosiSocio</span><img src="../../docs/logo.png" alt="" width="34" height="34"></a>
+      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="primaryNavigation">☰</button>
+      <nav id="primaryNavigation" aria-label="Navigation principale">
+        <a href="../">Accueil</a>
+        <a href="/app/#/application">Application</a>
+        <a href="./">Infographies</a>
+        <a href="../mode-emploi/">Mode d’emploi</a>
+        <a href="../methode/">Méthode</a>
+        <a href="../faq/">FAQ</a>
+        <a href="../contact/">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="wrap infographic-toolbar" id="infographicBrowse" aria-label="Rechercher une infographie">
+      <h1>Infographies PosiSocio</h1>
+      <p class="infographic-subtitle">Toutes les infographies PosiSocio</p>
+      <label class="search-wrap"><span class="search-icon" aria-hidden="true">⌕</span><input class="search-input" id="infographicSearch" type="search" placeholder="Rechercher par mots-clés" autocomplete="off"><button class="search-clear" id="clearSearch" type="button" aria-label="Effacer la recherche">×</button></label>
+      <div class="category-filters" id="categoryFilters" aria-label="Filtrer par catégorie"></div>
+      <div class="infographic-grid" id="infographicCatalog" aria-live="polite" aria-label="Infographies publiées"><p class="status-message">Chargement des infographies…</p></div>
+    </section>
+    <section class="wrap detail-view" id="infographicDetail" hidden></section>
+  </main>
+  <footer><div class="wrap footer-inner"><p>2026 - PosiSocio - Tous droits réservés</p><div class="footer-links"><a href="../">Accueil</a><a href="../mode-emploi/">Mode d’emploi</a><a href="../methode/">Méthode</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a></div></div></footer>
+</body>
+</html>
