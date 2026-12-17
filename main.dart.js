@@ -56951,7 +56951,7 @@ A.b4b(!0,null,A.j2(this.a1J(),0,null))},
 CI(){var s=0,r=A.T(t.H),q,p=this,o
 var $async$CI=A.U(function(a,b){if(a===1)return A.Q(b,r)
 for(;;)switch(s){case 0:s=3
-return A.J(A.yz(new A.pV(A.biL().gAQ()+"/app/#"+p.a1J())),$async$CI)
+return A.J(A.yz(new A.pV(A.biL().gAQ()+"/#"+p.a1J())),$async$CI)
 case 3:o=p.c
 if(o==null){s=1
 break}o=A.AR(o)
@@ -57003,7 +57003,7 @@ case 1:r=A.b([s.z,s.at],r)
 break
 default:r=A.b([s.ax],r)
 break}return r},
-a_d(a){var s,r=this.w,q=r?B.YL:B.Uk,p=this.c
+a_d(a){var s,r=this.w,q=r?B.YL:B.Ui,p=this.c
 p.toString
 s=A.B(p)
 return A.ls(new A.aCK(this,a,s.ax,s,r,q))},
@@ -72935,7 +72935,7 @@ r.toString
 a.$1(r)}},
 akS(a,b,c){var s,r,q,p,o,n,m,l,k,j,i,h=null,g=this.cE$,f=g.h(0,B.cT)
 A:{if(f instanceof A.x){f=new A.a_(c.$2(f,a),b.$2(f,a))
-break A}if(f==null){f=B.a9f
+break A}if(f==null){f=B.a9g
 break A}f=h}s=f.a
 r=h
 q=f.b
@@ -89203,7 +89203,7 @@ break A}q=l
 g=q
 if(q){q=B.a9M
 break A}q=!1===g
-if(q){q=B.a9n
+if(q){q=B.a9o
 break A}q=a}f=q.a
 e=a
 d=q.b
@@ -96587,7 +96587,7 @@ eE(a){return this.c.$1(a)}}
 A.aag.prototype={
 a89(a,b,c){return a.y3(b,c)},
 aJn(a,b,c){if(a.y4(b,c))return new A.a_(!0,a.y3(b,c))
-return B.a9u}}
+return B.a9v}}
 A.tL.prototype={
 aq(){return new A.Lm(A.a5(t.od),new A.O())}}
 A.aah.prototype={
@@ -101708,9 +101708,9 @@ switch(b.a){case 0:o=B.a9K
 break
 case 2:o=B.a9L
 break
-case 3:o=B.a9t
+case 3:o=B.a9u
 break
-case 1:o=B.a9v
+case 1:o=B.a9w
 break}s=o.a
 q.b=s
 r=o.b
@@ -109621,11 +109621,11 @@ this.O_()},
 O_(){var s,r,q,p,o,n,m=this,l=m.w
 switch(l.a.c.a){case 0:s=B.a9E
 break
-case 2:s=B.a9w
+case 2:s=B.a9x
 break
-case 3:s=B.a9r
+case 3:s=B.a9s
 break
-case 1:s=B.a9p
+case 1:s=B.a9q
 break
 default:s=null}r=s.a
 q=null
@@ -132567,17 +132567,17 @@ B.a9F=new A.a_("Infographies","/infographies")
 B.a8V=new A.a_("Mode d\u2019emploi","/guide")
 B.a91=new A.a_("M\xe9thode","/methode")
 B.a98=new A.a_("FAQ","/faq")
-B.a9j=new A.a_("Contact","/contact")
-B.nZ=s([B.a8Y,B.a8Q,B.a9F,B.a8V,B.a91,B.a98,B.a9j],A.a9("v<+(p,p)>"))
+B.a9k=new A.a_("Contact","/contact")
+B.nZ=s([B.a8Y,B.a8Q,B.a9F,B.a8V,B.a91,B.a98,B.a9k],A.a9("v<+(p,p)>"))
 B.TZ=s([0,100],t.n)
 B.o_=s([0,2,8],t.t)
 B.U_=s([0,4,2,1],t.t)
 B.a95=new A.tc("L\u2019espace social est une repr\xe9sentation des positions relatives des groupes ou des territoires selon les ressources dont ils disposent. PosiSocio le repr\xe9sente ici \xe0 partir d\u2019indicateurs \xe9conomiques et culturels. Chaque point du graphique correspond \xe0 une commune : il d\xe9crit des donn\xe9es agr\xe9g\xe9es \xe0 l\u2019\xe9chelle communale, et non la situation de chaque personne qui y habite.","Qu\u2019est-ce que l\u2019espace social ?")
-B.a9e=new A.tc("Les indicateurs proviennent de sources statistiques identifi\xe9es, notamment de l\u2019Insee et des r\xe9sultats \xe9lectoraux officiels. Les ann\xe9es de r\xe9f\xe9rence et les sources sont pr\xe9cis\xe9es dans les outils. Comme toute donn\xe9e statistique, ils d\xe9pendent des d\xe9finitions, des m\xe9thodes de collecte et de la disponibilit\xe9 des donn\xe9es. Ils d\xe9crivent des tendances \xe0 l\u2019\xe9chelle des communes et ne permettent pas de conclure sur la situation d\u2019une personne en particulier.","Est-ce que les donn\xe9es sont fiables ?")
+B.a9f=new A.tc("Les indicateurs proviennent de sources statistiques identifi\xe9es, notamment de l\u2019Insee et des r\xe9sultats \xe9lectoraux officiels. Les ann\xe9es de r\xe9f\xe9rence et les sources sont pr\xe9cis\xe9es dans les outils. Comme toute donn\xe9e statistique, ils d\xe9pendent des d\xe9finitions, des m\xe9thodes de collecte et de la disponibilit\xe9 des donn\xe9es. Ils d\xe9crivent des tendances \xe0 l\u2019\xe9chelle des communes et ne permettent pas de conclure sur la situation d\u2019une personne en particulier.","Est-ce que les donn\xe9es sont fiables ?")
 B.a9y=new A.tc("Une corr\xe9lation indique que deux variables \xe9voluent ensemble selon une certaine tendance. Elle ne d\xe9montre pas que l\u2019une provoque l\u2019autre : leur relation peut d\xe9pendre d\u2019autres facteurs, ou \xeatre due au hasard. Le graphique aide \xe0 observer des relations entre indicateurs, mais ne suffit pas \xe0 \xe9tablir une causalit\xe9.","Qu\u2019est-ce qu\u2019une corr\xe9lation ?")
 B.a9_=new A.tc("La m\xe9diane est la valeur qui partage une s\xe9rie de nombres rang\xe9s dans l\u2019ordre en deux groupes de taille \xe9gale : la moiti\xe9 des valeurs se trouve en dessous et l\u2019autre moiti\xe9 au-dessus. Si la s\xe9rie compte un nombre pair de valeurs, on prend la moyenne des deux valeurs centrales. Contrairement \xe0 la moyenne, la m\xe9diane est peu influenc\xe9e par les valeurs exceptionnellement \xe9lev\xe9es ou faibles.","Qu\u2019est-ce qu\u2019une m\xe9diane ?")
-B.a9s=new A.tc("Les lignes de rep\xe8re sont plac\xe9es aux m\xe9dianes des indicateurs \xe9conomique et culturel, calcul\xe9es sur l\u2019ensemble des communes du jeu de donn\xe9es. Une m\xe9diane partage les valeurs en deux groupes d\u2019effectifs proches ; elle n\u2019est pas n\xe9cessairement \xe9gale \xe0 50. Les lignes ne se trouvent donc au centre g\xe9om\xe9trique du graphique que si les deux m\xe9dianes valent exactement 50.","Pourquoi les axes du graphique ne sont pas centr\xe9s ?")
-B.U0=s([B.a95,B.a9e,B.a9y,B.a9_,B.a9s],A.a9("v<+answer,question(p,p)>"))
+B.a9t=new A.tc("Les lignes de rep\xe8re sont plac\xe9es aux m\xe9dianes des indicateurs \xe9conomique et culturel, calcul\xe9es sur l\u2019ensemble des communes du jeu de donn\xe9es. Une m\xe9diane partage les valeurs en deux groupes d\u2019effectifs proches ; elle n\u2019est pas n\xe9cessairement \xe9gale \xe0 50. Les lignes ne se trouvent donc au centre g\xe9om\xe9trique du graphique que si les deux m\xe9dianes valent exactement 50.","Pourquoi les axes du graphique ne sont pas centr\xe9s ?")
+B.U0=s([B.a95,B.a9f,B.a9y,B.a9_,B.a9t],A.a9("v<+answer,question(p,p)>"))
 B.Rp=new A.uV(0,"invalid")
 B.Rq=new A.uV(1,"ico")
 B.U2=s([B.Rp,B.Rq,B.ul],A.a9("v<uV>"))
@@ -132590,13 +132590,13 @@ B.a_2=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
 B.Yw=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
 B.a26=s([1.9622899599665666,-57.173814538844006,308.7233197812385],t.n)
 B.Uh=s([B.a_2,B.Yw,B.a26],t.zg)
+B.a9H=new A.nr("L\u2019application est n\xe9e d\u2019une curiosit\xe9 sociologique : les communes se positionnent-elles dans un espace social selon des logiques comparables \xe0 celles \xe9tudi\xe9es par Pierre Bourdieu \xe0 l\u2019\xe9chelle des individus ? Ce sociologue a \xe9tudi\xe9 la fa\xe7on dont ce qui nous rapproche et nous distingue fa\xe7onne nos pratiques. Il a d\xe9montr\xe9 que chaque individu occupe une position dans un \xab espace \xbb selon ses caract\xe9ristiques \xe9conomiques et culturelles, souvent h\xe9rit\xe9es.","L\u2019origine de PosiSocio")
+B.a9a=new A.nr("Pour explorer cette question, nous avons construit des indicateurs \xe9conomiques et culturels afin d\u2019attribuer un score aux communes et de les positionner. Nous avons mobilis\xe9 les donn\xe9es du recensement de la population et d\u2019autres bases de l\u2019Insee, puis plac\xe9 chaque commune sur un graphique : l\u2019axe horizontal repr\xe9sente la dimension \xe9conomique et l\u2019axe vertical la dimension culturelle (niveau de formation). Le r\xe9sultat est une r\xe9partition fid\xe8le aux travaux de Pierre Bourdieu sur l\u2019espace social \xe0 l\u2019\xe9chelle individuelle : d'une part, plus les communes sont form\xe9es, plus elles sont ais\xe9es ; d'autre part, on observe des pratiques, telles que le vote, qui diff\xe8rent en fonction de leur positionnement, suivant des logiques collectives.","Le r\xe9sultat : un graphique")
+B.a9p=new A.nr("PosiSocio a pour objectif, dans un premier temps, d\u2019analyser les communes en tant qu\u2019entit\xe9s, et de les comparer entre elles afin de faire ressortir des tendances. Ces tendances peuvent \xe9galement nous renseigner sur certains m\xe9canismes sociaux \xe0 l\u2019\xe9chelle des individus : ce qui s\u2019observe dans une commune r\xe9sulte de l\u2019agr\xe9gation des pratiques des personnes qui y vivent. Une ville plut\xf4t ais\xe9e peut ainsi pr\xe9senter des tendances associ\xe9es \xe0 une population plus favoris\xe9e. Attention, ce n\u2019est pas une v\xe9rit\xe9 absolue : m\xeame dans une commune ais\xe9e, des personnes en situation de pr\xe9carit\xe9 vivent et agissent au quotidien.","Du macro au micro ?")
+B.a9h=new A.nr("Maintenant, c\u2019est \xe0 vous de vous approprier l\u2019application. Explorez ce nouvel espace, posez-vous des questions et restez curieux.","\xc0 vous !")
+B.Ui=s([B.a9H,B.a9a,B.a9p,B.a9h],t.Lp)
 B.v5=s([0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],t.t)
 B.v6=s(["text","multiline","number","phone","datetime","emailAddress","url","visiblePassword","name","address","none","webSearch","twitter"],t.s)
-B.a9H=new A.nr("L\u2019application est n\xe9e d\u2019une curiosit\xe9 sociologique : les communes se positionnent-elles dans un espace social selon des logiques comparables \xe0 celles \xe9tudi\xe9es par Pierre Bourdieu \xe0 l\u2019\xe9chelle des individus ? Ce sociologue a \xe9tudi\xe9 la fa\xe7on dont ce qui nous rapproche et nous distingue fa\xe7onne nos pratiques. Il a d\xe9montr\xe9 que chaque individu occupe une position dans un \xab espace \xbb selon ses caract\xe9ristiques \xe9conomiques et culturelles, souvent h\xe9rit\xe9es.","L\u2019origine de PosiSocio")
-B.a9x=new A.nr("Pour explorer cette question, nous avons construit des indicateurs \xe9conomiques et culturels afin d\u2019attribuer un score aux communes et de les positionner. Nous avons mobilis\xe9 les donn\xe9es du recensement de la population et d\u2019autres bases de l\u2019Insee, puis plac\xe9 chaque commune sur un graphique : l\u2019axe horizontal repr\xe9sente la dimension \xe9conomique et l\u2019axe vertical la dimension culturelle. Le r\xe9sultat est une r\xe9partition fid\xe8le aux travaux de Pierre Bourdieu sur l\u2019espace social \xe0 l\u2019\xe9chelle individuelle : d'une part, plus les communes sont form\xe9es, plus elles sont ais\xe9es ; d'autre part, on observe des pratiques, telles que le vote, qui diff\xe8rent en fonction de leur positionnement, suivant des logiques collectives.","Le r\xe9sultat : un graphique")
-B.a9o=new A.nr("PosiSocio a pour objectif, dans un premier temps, d\u2019analyser les communes en tant qu\u2019entit\xe9s, et de les comparer entre elles afin de faire ressortir des tendances. Ces tendances peuvent \xe9galement nous renseigner sur certains m\xe9canismes sociaux \xe0 l\u2019\xe9chelle des individus : ce qui s\u2019observe dans une commune r\xe9sulte de l\u2019agr\xe9gation des pratiques des personnes qui y vivent. Une ville plut\xf4t ais\xe9e peut ainsi pr\xe9senter des tendances associ\xe9es \xe0 une population plus favoris\xe9e. Attention, ce n\u2019est pas une v\xe9rit\xe9 absolue : m\xeame dans une commune ais\xe9e, des personnes en situation de pr\xe9carit\xe9 vivent et agissent au quotidien.","Du macro au micro ?")
-B.a9g=new A.nr("Maintenant, c\u2019est \xe0 vous de vous approprier l\u2019application. Explorez ce nouvel espace, posez-vous des questions et restez curieux.","\xc0 vous !")
-B.Uk=s([B.a9H,B.a9x,B.a9o,B.a9g],t.Lp)
 B.Un=s([252,243,207,63],t.t)
 B.a8j=new A.w2(0,"none")
 B.EZ=new A.w2(1,"background")
@@ -132917,11 +132917,11 @@ B.iS=new A.rJ(3,"float")
 B.Ys=s([B.ak3,B.Ha,B.aj,B.iS],A.a9("v<rJ>"))
 B.Yv=s([17,18,0,1,2,3,4,5,16,6,7,8,9,10,11,12,13,14,15],t.t)
 B.vt=s([-0.0,1,-1,2,-2,3,4,6,-3,5,-4,-5,-6,7,-7,8,-8,-9],t.t)
-B.a9h=new A.a_(B.cl,"2012 \xb7 1er tour")
+B.a9i=new A.a_(B.cl,"2012 \xb7 1er tour")
 B.a9C=new A.a_(B.bZ,"2017 \xb7 1er tour")
 B.a9O=new A.a_(B.b7,"2022 \xb7 1er tour")
-B.a9c=new A.a_(B.ce,"2022 \xb7 2e tour")
-B.ke=s([B.a9h,B.a9C,B.a9O,B.a9c],t.cG)
+B.a9d=new A.a_(B.ce,"2022 \xb7 2e tour")
+B.ke=s([B.a9i,B.a9C,B.a9O,B.a9d],t.cG)
 B.IG=new A.Ei(2,"outer")
 B.rN=new A.u(0.09803921568627451,0,0,0,B.h)
 B.i=new A.e(0,0)
@@ -132939,10 +132939,10 @@ B.Mo=new A.u(1,0,0.5490196078431373,0.5843137254901961,B.h)
 B.M7=new A.u(1,0.8117647058823529,0.3607843137254902,0.21176470588235294,B.h)
 B.YB=s([B.NW,B.Mv,B.Nx,B.O1,B.MO,B.MG,B.M8,B.MB,B.Mo,B.M7],t.t_)
 B.kf=s([B.rG,B.jm,B.mA],t.t_)
-B.a9i=new A.nr("Chaque point repr\xe9sente une commune dans un espace social : en horizontal le niveau de vie et en verticale le niveau de formation. La taille du point varie en fonction de la taille de la population de la commune associ\xe9e. Cliquer sur un point permet d'afficher le nom de la commune.","Lire le graphique")
+B.a9j=new A.nr("Chaque point repr\xe9sente une commune dans un espace social : en horizontal le niveau de vie et en verticale le niveau de formation. La taille du point varie en fonction de la taille de la population de la commune associ\xe9e. Cliquer sur un point permet d'afficher le nom de la commune.","Lire le graphique")
 B.a90=new A.nr(u.r,"Les outils rapides")
 B.a9I=new A.nr(u.v,"Explorer les filtres et les outils")
-B.YL=s([B.a9i,B.a90,B.a9I],t.Lp)
+B.YL=s([B.a9j,B.a90,B.a9I],t.Lp)
 B.GF=new A.Bp(0,"left")
 B.GG=new A.Bp(1,"right")
 B.YN=s([B.GF,B.GG],A.a9("v<Bp>"))
@@ -133236,10 +133236,10 @@ B.Y1=s([250,255,254,255,254,255,255,255,255,255,255],t.t)
 B.kk=s([254,255,255,255,255,255,255,255,255,255,255],t.t)
 B.Yr=s([B.V7,B.Y1,B.kk],t.q)
 B.XD=s([B.fD,B.YZ,B.WH,B.a0y,B.ZG,B.Xh,B.Yr,B.fD],t.wX)
-B.Uj=s([217,255,255,255,255,255,255,255,255,255,255],t.t)
+B.Uk=s([217,255,255,255,255,255,255,255,255,255,255],t.t)
 B.YC=s([225,252,241,253,255,255,254,255,255,255,255],t.t)
 B.a_Z=s([234,250,241,250,253,255,253,254,255,255,255],t.t)
-B.a0Q=s([B.Uj,B.YC,B.a_Z],t.q)
+B.a0Q=s([B.Uk,B.YC,B.a_Z],t.q)
 B.of=s([255,254,255,255,255,255,255,255,255,255,255],t.t)
 B.Wu=s([223,254,254,255,255,255,255,255,255,255,255],t.t)
 B.W3=s([238,253,254,254,255,255,255,255,255,255,255],t.t)
@@ -133404,10 +133404,10 @@ B.bt=new A.i8(4,"trackpad")
 B.c4=new A.i8(5,"unknown")
 B.a1t=s([B.aB,B.bs,B.bm,B.cv,B.bt,B.c4],A.a9("v<i8>"))
 B.a1v=s(["csp_farmers","csp_artisans","csp_executives","csp_intermediate","csp_employees","csp_workers","csp_retired","csp_inactive"],t.s)
-B.a9a=new A.CZ("Chaque point repr\xe9sente une commune dans un espace social : en horizontal le niveau de vie et en verticale le niveau de formation. La taille du point varie en fonction de la taille de la population de la commune associ\xe9e. Cliquer sur un point permet d'afficher le nom de la commune. Les zones grises claires correspondent aux d\xe9ciles extr\xeames de l\u2019ensemble des communes, c\u2019est-\xe0-dire 10 % sur l\u2019axe horizontal ou vertical. Les zones grises fonc\xe9es correspondent au croisement des d\xe9ciles des axes horizontal et vertical.","Lire le graphique")
+B.a9b=new A.CZ("Chaque point repr\xe9sente une commune dans un espace social : en horizontal le niveau de vie et en verticale le niveau de formation. La taille du point varie en fonction de la taille de la population de la commune associ\xe9e. Cliquer sur un point permet d'afficher le nom de la commune. Les zones grises claires correspondent aux d\xe9ciles extr\xeames de l\u2019ensemble des communes, c\u2019est-\xe0-dire 10 % sur l\u2019axe horizontal ou vertical. Les zones grises fonc\xe9es correspondent au croisement des d\xe9ciles des axes horizontal et vertical.","Lire le graphique")
 B.a9D=new A.CZ(u.r,"Les outils rapides")
-B.a9b=new A.CZ(u.v,"Explorer les filtres et les outils")
-B.a1w=s([B.a9a,B.a9D,B.a9b],A.a9("v<+detail,title(p,p)>"))
+B.a9c=new A.CZ(u.v,"Explorer les filtres et les outils")
+B.a1w=s([B.a9b,B.a9D,B.a9c],A.a9("v<+detail,title(p,p)>"))
 B.fI=new A.iQ(0,"controlModifier")
 B.fJ=new A.iQ(1,"shiftModifier")
 B.fK=new A.iQ(2,"altModifier")
@@ -133468,24 +133468,24 @@ B.uh=new A.iG(900)
 B.a2_=s([B.nN,B.QP,B.QQ,B.B,B.aI,B.jY,B.aO,B.QR,B.uh],A.a9("v<iG>"))
 B.kp=s([0,1,8,16,9,2,3,10,17,24,32,25,18,11,4,5,12,19,26,33,40,48,41,34,27,20,13,6,7,14,21,28,35,42,49,56,57,50,43,36,29,22,15,23,30,37,44,51,58,59,52,45,38,31,39,46,53,60,61,54,47,55,62,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63],t.t)
 B.a23=s([0.015176349177441876,0.045529047532325624,0.07588174588720938,0.10623444424209313,0.13658714259697685,0.16693984095186062,0.19729253930674434,0.2276452376616281,0.2579979360165119,0.28835063437139563,0.3188300904430532,0.350925934958123,0.3848314933096426,0.42057480301049466,0.458183274052838,0.4976837250274023,0.5391024159806381,0.5824650784040898,0.6277969426914107,0.6751227633498623,0.7244668422128921,0.775853049866786,0.829304845476233,0.8848452951698498,0.942497089126609,1.0022825574869039,1.0642236851973577,1.1283421258858297,1.1946592148522128,1.2631959812511864,1.3339731595349034,1.407011200216447,1.4823302800086415,1.5599503113873272,1.6398909516233677,1.7221716113234105,1.8068114625156377,1.8938294463134073,1.9832442801866852,2.075074464868551,2.1693382909216234,2.2660538449872063,2.36523901573795,2.4669114995532007,2.5710888059345764,2.6777882626779785,2.7870270208169257,2.898822059350997,3.0131901897720907,3.1301480604002863,3.2497121605402226,3.3718988244681087,3.4967242352587946,3.624204428461639,3.754355295633311,3.887192587735158,4.022731918402185,4.160988767090289,4.301978482107941,4.445716283538092,4.592217266055746,4.741496401646282,4.893568542229298,5.048448422192488,5.20615066083972,5.3666897647573375,5.5300801301023865,5.696336044816294,5.865471690767354,6.037501145825082,6.212438385869475,6.390297286737924,6.571091626112461,6.7548350853498045,6.941541251256611,7.131223617812143,7.323895587840543,7.5195704746346665,7.7182615035334345,7.919981813454504,8.124744458384042,8.332562408825165,8.543448553206703,8.757415699253682,8.974476575321063,9.194643831691977,9.417930041841839,9.644347703669503,9.873909240696694,10.106627003236781,10.342513269534024,10.58158024687427,10.8238400726681,11.069304815507364,11.317986476196008,11.569896988756009,11.825048221409341,12.083451977536606,12.345119996613247,12.610063955123938,12.878295467455942,13.149826086772048,13.42466730586372,13.702830557985108,13.984327217668513,14.269168601521828,14.55736596900856,14.848930523210871,15.143873411576273,15.44220572664832,15.743938506781891,16.04908273684337,16.35764934889634,16.66964922287304,16.985093187232053,17.30399201960269,17.62635644741625,17.95219714852476,18.281524751807332,18.614349837764564,18.95068293910138,19.290534541298456,19.633915083172692,19.98083495742689,20.331304511189067,20.685334046541502,21.042933821039977,21.404114048223256,21.76888489811322,22.137256497705877,22.50923893145328,22.884842241736916,23.264076429332462,23.6469514538663,24.033477234264016,24.42366364919083,24.817520537484558,25.21505769858089,25.61628489293138,26.021211842414342,26.429848230738664,26.842203703840827,27.258287870275353,27.678110301598522,28.10168053274597,28.529008062403893,28.96010235337422,29.39497283293396,29.83362889318845,30.276079891419332,30.722335150426627,31.172403958865512,31.62629557157785,32.08401920991837,32.54558406207592,33.010999283389665,33.4802739966603,33.953417292456834,34.430438229418264,34.911345834551085,35.39614910352207,35.88485700094671,36.37747846067349,36.87402238606382,37.37449765026789,37.87891309649659,38.38727753828926,38.89959975977785,39.41588851594697,39.93615253289054,40.460400508064545,40.98864111053629,41.520882981230194,42.05713473317016,42.597404951718396,43.141702194811224,43.6900349931913,44.24241185063697,44.798841244188324,45.35933162437017,45.92389141541209,46.49252901546552,47.065252796817916,47.64207110610409,48.22299226451468,48.808024568002054,49.3971762874833,49.9904556690408,50.587870934119984,51.189430279724725,51.79514187861014,52.40501387947288,53.0190544071392,53.637271562750364,54.259673423945976,54.88626804504493,55.517063457223934,56.15206766869424,56.79128866487574,57.43473440856916,58.08241284012621,58.734331877617365,59.39049941699807,60.05092333227251,60.715611475655585,61.38457167773311,62.057811747619894,62.7353394731159,63.417162620860914,64.10328893648692,64.79372614476921,65.48848194977529,66.18756403501224,66.89098006357258,67.59873767827808,68.31084450182222,69.02730813691093,69.74813616640164,70.47333615344107,71.20291564160104,71.93688215501312,72.67524319850172,73.41800625771542,74.16517879925733,74.9167682708136,75.67278210128072,76.43322770089146,77.1981124613393,77.96744375590167,78.74122893956174,79.51947534912904,80.30219030335869,81.08938110306934,81.88105503125999,82.67721935322541,83.4778813166706,84.28304815182372,85.09272707154808,85.90692527145302,86.72564993000343,87.54890820862819,88.3767072518277,89.2090541872801,90.04595612594655,90.88742016217518,91.73345337380438,92.58406282226491,93.43925555268066,94.29903859396902,95.16341895893969,96.03240364439274,96.9059996312159,97.78421388448044,98.6670533535366,99.55452497210776],t.n)
-B.a9q=new A.a_(0.7078,8.3194)
+B.a9r=new A.a_(0.7078,8.3194)
 B.a97=new A.a_(0.7895,2.4523)
 B.a9N=new A.a_(0.8379,1.8528)
 B.a8Z=new A.a_(0.8701,1.6891)
-B.a9k=new A.a_(0.8932,1.5806)
+B.a9l=new A.a_(0.8932,1.5806)
 B.a92=new A.a_(0.9107,1.5043)
 B.a96=new A.a_(0.9244,1.447)
 B.a94=new A.a_(0.9355,1.4037)
-B.a9l=new A.a_(0.9448,1.3701)
+B.a9m=new A.a_(0.9448,1.3701)
 B.a8S=new A.a_(0.9526,1.3431)
-B.a9d=new A.a_(0.9594,1.3212)
-B.a9m=new A.a_(0.9653,1.3032)
+B.a9e=new A.a_(0.9594,1.3212)
+B.a9n=new A.a_(0.9653,1.3032)
 B.a9z=new A.a_(0.9705,1.288)
-B.vR=s([B.a9q,B.a97,B.a9N,B.a8Z,B.a9k,B.a92,B.a96,B.a94,B.a9l,B.a8S,B.a9d,B.a9m,B.a9z],t.UO)
+B.vR=s([B.a9r,B.a97,B.a9N,B.a8Z,B.a9l,B.a92,B.a96,B.a94,B.a9m,B.a8S,B.a9e,B.a9n,B.a9z],t.UO)
 B.Uv=s([2,6,2,6],t.t)
 B.VU=s([6,2,6,2],t.t)
 B.Ut=s([2,2,6,6],t.t)
-B.Ui=s([1,3,3,9],t.t)
+B.Uj=s([1,3,3,9],t.t)
 B.Vc=s([4,0,12,0],t.t)
 B.UF=s([3,1,9,3],t.t)
 B.Wg=s([8,8,0,0],t.t)
@@ -133496,7 +133496,7 @@ B.VV=s([6,6,2,2],t.t)
 B.UI=s([3,9,1,3],t.t)
 B.U8=s([12,0,4,0],t.t)
 B.Wq=s([9,3,3,1],t.t)
-B.bG=s([B.va,B.Uv,B.o1,B.VU,B.Ut,B.Ui,B.Vc,B.UF,B.Wg,B.Vd,B.Ud,B.U9,B.VV,B.UI,B.U8,B.Wq],t.q)
+B.bG=s([B.va,B.Uv,B.o1,B.VU,B.Ut,B.Uj,B.Vc,B.UF,B.Wg,B.Vd,B.Ud,B.U9,B.VV,B.UI,B.U8,B.Wq],t.q)
 B.fE=s([0,-128,64,-64,32,-96,96,-32,16,-112,80,-48,48,-80,112,-16,8,-120,72,-56,40,-88,104,-24,24,-104,88,-40,56,-72,120,-8,4,-124,68,-60,36,-92,100,-28,20,-108,84,-44,52,-76,116,-12,12,-116,76,-52,44,-84,108,-20,28,-100,92,-36,60,-68,124,-4,2,-126,66,-62,34,-94,98,-30,18,-110,82,-46,50,-78,114,-14,10,-118,74,-54,42,-86,106,-22,26,-102,90,-38,58,-70,122,-6,6,-122,70,-58,38,-90,102,-26,22,-106,86,-42,54,-74,118,-10,14,-114,78,-50,46,-82,110,-18,30,-98,94,-34,62,-66,126,-2,1,-127,65,-63,33,-95,97,-31,17,-111,81,-47,49,-79,113,-15,9,-119,73,-55,41,-87,105,-23,25,-103,89,-39,57,-71,121,-7,5,-123,69,-59,37,-91,101,-27,21,-107,85,-43,53,-75,117,-11,13,-115,77,-51,45,-83,109,-19,29,-99,93,-35,61,-67,125,-3,3,-125,67,-61,35,-93,99,-29,19,-109,83,-45,51,-77,115,-13,11,-117,75,-53,43,-85,107,-21,27,-101,91,-37,59,-69,123,-5,7,-121,71,-57,39,-89,103,-25,23,-105,87,-41,55,-73,119,-9,15,-113,79,-49,47,-81,111,-17,31,-97,95,-33,63,-65,127,-1],t.t)
 B.u=new A.zV(0,"ignored")
 B.bH=new A.j(4294967304)
@@ -134249,7 +134249,7 @@ B.AP=new A.bI(B.ao,[],A.a9("bI<ie,uM<dB>>"))
 B.a3Y=new A.bI(B.ao,[],A.a9("bI<fO,m>"))
 B.kA=new A.bI(B.ao,[],A.a9("bI<@,@>"))
 B.a4P={"/":0,"/infographies":1,"/guide":2,"/methode":3,"/faq":4,"/contact":5}
-B.a41=new A.bI(B.a4P,["/","/infographies/","/mode-emploi/","/methode/","/faq/","/contact/"],t.li)
+B.a41=new A.bI(B.a4P,["/vitrine/","/vitrine/infographies/","/vitrine/mode-emploi/","/vitrine/methode/","/vitrine/faq/","/vitrine/contact/"],t.li)
 B.V_=s([42,null,null,8589935146],t.Z)
 B.V0=s([43,null,null,8589935147],t.Z)
 B.V2=s([45,null,null,8589935149],t.Z)
@@ -134897,16 +134897,16 @@ B.dq=new A.a_(0,100)
 B.a8R=new A.a_(0,!0)
 B.cw=new A.Bz(2,"collapsed")
 B.a8T=new A.a_(B.cw,B.cw)
-B.a9f=new A.a_(B.L,0)
+B.a9g=new A.a_(B.L,0)
 B.iQ=new A.Bz(0,"left")
 B.iR=new A.Bz(1,"right")
-B.a9n=new A.a_(B.iQ,B.iR)
-B.a9p=new A.a_(B.iF,B.iG)
-B.a9r=new A.a_(B.iG,B.iF)
-B.a9t=new A.a_(!1,!1)
-B.a9u=new A.a_(!1,null)
-B.a9v=new A.a_(!1,!0)
-B.a9w=new A.a_(B.iC,B.iD)
+B.a9o=new A.a_(B.iQ,B.iR)
+B.a9q=new A.a_(B.iF,B.iG)
+B.a9s=new A.a_(B.iG,B.iF)
+B.a9u=new A.a_(!1,!1)
+B.a9v=new A.a_(!1,null)
+B.a9w=new A.a_(!1,!0)
+B.a9x=new A.a_(B.iC,B.iD)
 B.a9A=new A.Nu(null,null)
 B.a9E=new A.a_(B.iD,B.iC)
 B.a9K=new A.a_(!0,!1)

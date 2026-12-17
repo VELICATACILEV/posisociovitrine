@@ -12,13 +12,13 @@
       if (!fragment.startsWith('#/')) return;
       const route = fragment.slice(1).split('?')[0];
       const legacyPages = {
-        '/infographies': '/infographies/',
-        '/guide': '/mode-emploi/',
-        '/methode': '/methode/',
-        '/faq': '/faq/',
-        '/contact': '/contact/',
+        '/infographies': '/vitrine/infographies/',
+        '/guide': '/vitrine/mode-emploi/',
+        '/methode': '/vitrine/methode/',
+        '/faq': '/vitrine/faq/',
+        '/contact': '/vitrine/contact/',
       };
-      if (route === '/application') location.replace(`/app/${fragment}`);
+      if (route === '/application') location.replace(`/${fragment}`);
       else if (legacyPages[route]) location.replace(legacyPages[route]);
     })();
   </script>
@@ -36,7 +36,7 @@
       <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="primaryNavigation">☰</button>
       <nav id="primaryNavigation" aria-label="Navigation principale">
         <a href="./">Accueil</a>
-        <a href="/app/#/application">Application</a>
+        <a href="/#/application">Application</a>
         <a href="infographies/">Infographies</a>
         <a href="mode-emploi/">Mode d’emploi</a>
         <a href="methode/">Méthode</a>
@@ -51,7 +51,7 @@
       <div class="welcome">
         <h1>Bienvenue sur PosiSocio</h1>
         <p class="welcome-copy">Cette application a pour vocation de faciliter la compréhension du monde social à l’échelle des communes. Que vous soyez chercheur, journaliste ou simple curieux, vous pourrez découvrir comment se positionnent les communes françaises dans un espace social, façonné par les conditions économiques et culturelles de leurs habitants, et comment cette position sociale détermine des tendances, telles que les comportements électoraux.<br><br>L’objectif est d’offrir des repères pour mieux comprendre les dynamiques sociales qui distinguent les communes et façonnent leurs réalités, mais également celles de leurs habitants.</p>
-        <a class="launch-card" href="/app/#/application">
+        <a class="launch-card" href="/#/application">
           <span class="launch-icon" aria-hidden="true">⁙</span>
           <span class="launch-copy"><strong>L’application PosiSocio</strong><span>Explorer le graphique pour comprendre le positionnement des communes dans l’espace social.</span></span>
           <span class="chevron" aria-hidden="true">›</span>
