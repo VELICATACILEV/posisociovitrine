@@ -1,5 +1,5 @@
 (() => {
-  const applicationUrl = `${location.origin}/#/application`;
+  const applicationUrl = `${location.origin}/app/#/application`;
   const assetPrefix = document.body.dataset.assetPrefix || '../';
   const assetUrl = (path) => `${assetPrefix}${path}`;
   const titleSlug = (title) => String(title || '')

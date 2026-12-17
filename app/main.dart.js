@@ -56951,7 +56951,7 @@ A.b4b(!0,null,A.j2(this.a1J(),0,null))},
 CI(){var s=0,r=A.T(t.H),q,p=this,o
 var $async$CI=A.U(function(a,b){if(a===1)return A.Q(b,r)
 for(;;)switch(s){case 0:s=3
-return A.J(A.yz(new A.pV(A.biL().gAQ()+"/#"+p.a1J())),$async$CI)
+return A.J(A.yz(new A.pV(A.biL().gAQ()+"/app/#"+p.a1J())),$async$CI)
 case 3:o=p.c
 if(o==null){s=1
 break}o=A.AR(o)
@@ -134249,7 +134249,7 @@ B.AP=new A.bI(B.ao,[],A.a9("bI<ie,uM<dB>>"))
 B.a3Y=new A.bI(B.ao,[],A.a9("bI<fO,m>"))
 B.kA=new A.bI(B.ao,[],A.a9("bI<@,@>"))
 B.a4P={"/":0,"/infographies":1,"/guide":2,"/methode":3,"/faq":4,"/contact":5}
-B.a41=new A.bI(B.a4P,["/vitrine/","/vitrine/infographies/","/vitrine/mode-emploi/","/vitrine/methode/","/vitrine/faq/","/vitrine/contact/"],t.li)
+B.a41=new A.bI(B.a4P,["/","/infographies/","/mode-emploi/","/methode/","/faq/","/contact/"],t.li)
 B.V_=s([42,null,null,8589935146],t.Z)
 B.V0=s([43,null,null,8589935147],t.Z)
 B.V2=s([45,null,null,8589935149],t.Z)
